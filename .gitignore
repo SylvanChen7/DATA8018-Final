@@ -1,21 +1,9 @@
-# Reference materials (large, not needed for deployment)
-papers/
-Slides_ref/
-astro-paper-main/
+# Everything ignored by default
+*
 
-# Archives
-*.zip
-
-# macOS
-.DS_Store
-
-# Editor / IDE
-.idea/
-.vscode/
-
-# Vercel
-.vercel/
-
-# Claude Code
-.claude/
-docs/superpowers/
+# Only track these
+!.gitignore
+!index.html
+!content.md
+!images/
+!images/*.png
