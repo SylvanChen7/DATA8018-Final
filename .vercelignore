@@ -1,0 +1,11 @@
+papers/
+Slides_ref/
+astro-paper-main/
+docs/
+*.zip
+*.bib
+*.md
+!index.html
+DATA8018_proj_v4.html
+.claude/
+.DS_Store
