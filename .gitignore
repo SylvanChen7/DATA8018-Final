@@ -1,0 +1,21 @@
+# Reference materials (large, not needed for deployment)
+papers/
+Slides_ref/
+astro-paper-main/
+
+# Archives
+*.zip
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+
+# Vercel
+.vercel/
+
+# Claude Code
+.claude/
+docs/superpowers/
